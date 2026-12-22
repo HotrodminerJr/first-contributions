@@ -1,1 +1,1 @@
-Favourite opening: Italian
+Favourite opening: Sicilian
