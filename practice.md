@@ -1,1 +1,1 @@
-Favourite opening: Sicilian
+Favourite opening: London
